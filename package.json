@@ -27,7 +27,7 @@
     "copy-webpack-plugin": "^14.0.0",
     "curlconverter": "^4.12.0",
     "eslint": "^10.11.0",
-    "eslint-config-prettier": "^10.1.8",
+    "eslint-config-prettier": "^10.1.9",
     "eslint-plugin-prettier": "^5.5.7",
     "globals": "^17.13.0",
     "jq-web": "^0.6.2",
